@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning Making human level bots and unconventional codes
 - 💞️ I’m looking to collaborate with someone having intrest in making Bots and AIs , or generally anything!
 - 📫 How to reach me 1ishanmanisingh@gmail.com or Discord : "code7x" username
-- coding as a serious hobby not a job, since 2018.
+- coding since 2018, more actively from 2021.
   
 ### Education : 
  - Vellore Institute of Technology, Chennai, India.
